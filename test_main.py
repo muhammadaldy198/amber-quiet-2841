@@ -10,6 +10,8 @@ def test_gate():
     assert "Agents will" in LINE and "2027" in LINE
     assert LINE.count(".") == 1
     assert len(LINE.split()) >= 20
+    assert "grocery app" in LINE
+    assert "patched nightly" in LINE
 
 
 if __name__ == "__main__":
